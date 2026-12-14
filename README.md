@@ -68,3 +68,25 @@ Els filtres de Gmail permeten aplicar accions automàtiques als missatges que co
 7. Repetir el procés per a la resta de filtres.
 
 ![Filtre puig](image.png)
+
+## 5. Activar la resposta automàtica de vacances
+
+Gmail permet enviar una resposta automàtica quan arriba un correu durant un període d'absència.
+
+**Text que demana la pràctica:**
+
+`Estic de vacances!`
+
+**Passos:**
+
+1. Obrir Gmail.
+2. Entrar a **Configuració** i seleccionar **Mostra tota la configuració**.
+3. Buscar l'apartat **Resposta automàtica**.
+4. Activar-la.
+5. Escriure el missatge `Estic de vacances!`.
+6. Indicar les dates d'inici i finalització que corresponguin.
+7. Guardar els canvis.
+
+![Configuració de la resposta automàtica](imagen_2026-12-14_034946430.png)
+
+---
