@@ -90,3 +90,45 @@ Gmail permet enviar una resposta automàtica quan arriba un correu durant un per
 ![Configuració de la resposta automàtica](imagen_2026-12-14_034946430.png)
 
 ---
+
+# Fase 2. Comprovar l'accés al correu
+
+## 1. Comprovar si IMAP està activat
+
+Al compte de Gmail del centre:
+
+1. Obrir Gmail.
+2. Entrar a **Configuració** → **Mostra tota la configuració**.
+3. Obrir la pestanya **Reenviament i correu POP/IMAP**
+4. Comprovar l'estat de l'accés IMAP.
+
+![Captura:](imagen_2026-12-14_040914649.png)
+
+## 2. Prova d'enviament entre dos comptes
+
+S'utilitzaran el compte del centre i un compte secundari.
+
+**Captures:**  
+![]()
+
+## 3. SPF, DKIM i DMARC
+
+Aquests tres mecanismes ajuden a comprovar que els correus d'un domini són legítims i redueixen la possibilitat de suplantació d'identitat.
+
+| Mecanisme | Funció |
+|---|---|
+| SPF | Indica quins servidors estan autoritzats a enviar correus en nom d'un domini. |
+| DKIM | Afegeix una signatura digital al missatge perquè se'n pugui comprovar l'autenticitat i que no s'ha modificat. |
+| DMARC | Estableix com s'han de tractar els missatges que no superen les comprovacions SPF o DKIM i permet obtenir informes. |
+
+**Comprovació:** obrir el correu de prova rebut, consultar-ne l'opció **Mostra l'original** i localitzar els resultats d'autenticació SPF, DKIM i DMARC.
+
+**Resultats reals:**
+
+| Comprovació | Resultat |
+|---|---|
+| SPF | [] |
+| DKIM | [] |
+| DMARC | [] |
+
+**Captura:**
