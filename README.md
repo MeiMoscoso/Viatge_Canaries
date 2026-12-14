@@ -132,3 +132,9 @@ Aquests tres mecanismes ajuden a comprovar que els correus d'un domini sÃ³n legÃ
 | DMARC | [] |
 
 **Captura:**
+
+
+
+
+
+> No consigo mas que esto profe
