@@ -137,4 +137,4 @@ Aquests tres mecanismes ajuden a comprovar que els correus d'un domini sÃ³n legÃ
 
 
 
-> No consigo mas que esto profe
+> No consigo mas que esto profe. Las fotos dejaron de aparecer y no puedo poner nuevas, no se porque.
