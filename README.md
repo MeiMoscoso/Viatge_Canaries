@@ -43,7 +43,7 @@ IMAP i POP3 són protocols per rebre correus electrònics.
 5. Obrir el menú de tres punts de l'etiqueta.
 6. Seleccionar el color verd.
 
-![Etiqueta institut](imagen_2026-12-14_022521114.png)
+![Etiqueta institut](Captura de pantalla 2026-12-14 022505.png)
 
 ## 4. Crear els cinc filtres
 
