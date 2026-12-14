@@ -21,3 +21,50 @@
 | Google Calendar | Organitzar esdeveniments, cites i recordatoris. | Estudiants, professorat, treballadors i equips. |
 | Google Docs | Crear, editar i compartir documents de text. | Estudiants, professorat i persones que treballen amb documents. |
 | Google Sheets | Crear fulls de càlcul, fer operacions i elaborar gràfics. | Estudiants, empreses i persones que necessiten organitzar dades. |
+
+## 2. Diferències entre IMAP i POP3
+
+IMAP i POP3 són protocols per rebre correus electrònics. 
+  -  **IMAP** manté els missatges al servidor i sincronitza els canvis entre diversos dispositius.
+  -  **POP3** descarrega els missatges a un dispositiu i, segons la configuració, pot eliminar-ne la còpia del servidor.
+
+  MAP és pràctic quan es consulta el correu des de diferents dispositius; POP3 s'utilitza principalment per descarregar els missatges.
+
+## 3. Crear l'etiqueta `institut`
+
+**Objectiu:** crear una etiqueta anomenada `institut` i posar-la de color verd per identificar els correus relacionats amb el centre.
+
+**Passos:**
+
+1. Obrir Gmail amb el compte del centre.
+2. Al menú lateral, buscar l'apartat **Etiquetes**.
+3. Seleccionar **Crea una etiqueta**.
+4. Escriure `institut` i confirmar.
+5. Obrir el menú de tres punts de l'etiqueta.
+6. Seleccionar el color verd.
+
+![Etiqueta institut](imagen_2026-12-14_022521114.png)
+
+## 4. Crear els cinc filtres
+
+Els filtres de Gmail permeten aplicar accions automàtiques als missatges que compleixen unes condicions.
+
+| Filtre | Condició | Acció |
+|---|---|---|
+| 1 | El missatge conté `puig`. | Aplicar l'etiqueta `institut`. |
+| 2 | El missatge conté `publicitat`. | Ometre la safata d'entrada i classificar-lo com a promoció, tal com indica l'enunciat. |
+| 3 | Missatge de `rusben@elpuig.xeill.net`. | Marcar-lo com a important. |
+| 4 | Missatge de `caridadcastillo@elpuig.xeill.net`. | Marcar-lo com a important. |
+| 5 | Missatge de `moscosomei@elpuig.xeill.net`. | Marcar-lo com a destacat. |
+
+**Passos per crear cada filtre:**
+
+1. Obrir Gmail.
+2. Fer clic a les opcions de cerca avançada.
+3. Escriure la condició del filtre (per exemple, `puig`).
+4. Seleccionar **Crea un filtre**.
+5. Marcar l'acció que correspongui.
+6. Guardar el filtre.
+7. Repetir el procés per a la resta de filtres.
+
+![Filtre puig](image.png)
